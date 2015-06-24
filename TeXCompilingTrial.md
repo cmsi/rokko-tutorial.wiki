@@ -3,8 +3,7 @@
 ### includegraphicsを使った図の貼り付けの問題
 
 bounding boxについて
-* MacTeX2015では、extractbbが自動実行される際にルート権限の問題は起こらないそう。
-* だが、jpegの貼り付けでは、bounding boxがないとエラーになることがある。
+
 * latexコマンド側での自動実行に期待せず、Makefileの中で、texソースをコンパイルする前にextractbbを実行するように対応するべきか？
 
 `pdflatex`の問題
@@ -32,7 +31,8 @@ bounding boxについて
 ```
 \documentclass[dvipdfmx]{beamer}
 ```
-オプションdvipdfmxがないと、bounding boxを認識できない。(xbbファイルが与えられていても）
+オプションdvipdfmxがないと、jpeg等の貼り付けで、includegraphics使用時にbounding boxを認識できない。(xbbファイルが与えられていても）
+* ちなみに、TeX実行時にextractbbは自動で実行される。さらに、MacTeX2015では、extractbbが自動実行される際にルート権限の問題は起こらないそう。
 
 * pdflatex
 ```
