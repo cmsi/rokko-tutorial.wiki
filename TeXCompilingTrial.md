@@ -27,8 +27,7 @@ bounding boxについて
 `platex`でも、問題なかった。
 
 #### Beamerクラスのオプション
-* platex
-```
+* platex```
 \documentclass[dvipdfmx]{beamer}
 ```
 オプションdvipdfmxがないと、jpeg等の貼り付けで、includegraphics使用時にbounding boxを認識できない。(xbbファイルが与えられていても）
