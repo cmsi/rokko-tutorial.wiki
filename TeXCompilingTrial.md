@@ -9,7 +9,7 @@ bounding boxについて
 
 `pdflatex`の問題
 * `pdflatex`では、余白を含めて図が貼り付けられるので、図が小さくなってしまう。
-* platexでは余白は無視されるようだ
+* platexでは余白は無視されるため、問題になっていなかった。
 * おそらく、bounding boxとは別問題（extractbbを実行して、xbbファイルを用意しても改善しないため。）
 * `pdfcrop`コマンドを使って、余白を取り除く。
 
