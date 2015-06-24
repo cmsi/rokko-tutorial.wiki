@@ -27,16 +27,12 @@ bounding boxについて
 `platex`でも、問題なかった。
 
 #### Beamerクラスのオプション
-* platex```
-\documentclass[dvipdfmx]{beamer}
-```
-オプションdvipdfmxがないと、jpeg等の貼り付けで、includegraphics使用時にbounding boxを認識できない。(xbbファイルが与えられていても）
-* ちなみに、TeX実行時にextractbbは自動で実行される。さらに、MacTeX2015では、extractbbが自動実行される際にルート権限の問題は起こらないそう。
+* platex: `\documentclass[dvipdfmx]{beamer}`
+ * オプションdvipdfmxがないと、jpeg等の貼り付けで、includegraphics使用時にbounding boxを認識できない。(xbbファイルが与えられていても）
+ * ちなみに、TeX実行時にextractbbは自動で実行される。さらに、MacTeX2015では、extractbbが自動実行される際にルート権限の問題は起こらないそう。
 
-* pdflatex
-```
-\documentclass{beamer}
-```
+* pdflatex `\documentclass{beamer}`
+
 二種類のメインtexファイルを作って、Makefileで処理を分けるしかなさそう。
 
 
