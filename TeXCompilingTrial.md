@@ -11,7 +11,7 @@ bounding boxについて
 * `pdflatex`では、余白を含めて図が貼り付けられるので、図が小さくなってしまう。
 * platexでは余白は無視されるため、問題になっていなかった。
 * おそらく、bounding boxとは別問題（extractbbを実行して、xbbファイルを用意しても改善しないため。）
-* `pdfcrop`コマンドを使って、余白を取り除く。
+* `pdfcrop`コマンドを使って、余白を取り除けば、上記の問題は解決。
 
 ### `pdflatex`で、underscoreをhrefすると文字化けする問題
 以下の条件を満たすと、文字化けする。
@@ -25,5 +25,19 @@ bounding boxについて
 \newcommand{\RokkoFilename}[1]{%
 \href{https://github.com/t-sakashita/rokko/tree/master/#1}{\url{#1}}}
 ```
-platexでも、問題なかった。
+`platex`でも、問題なかった。
+
+#### Beamerクラスのオプション
+* platex
+```
+\documentclass[dvipdfmx]{beamer}
+```
+オプションdvipdfmxがないと、bounding boxを認識できない。(xbbファイルが与えられていても）
+
+* pdflatex
+```
+\documentclass{beamer}
+```
+
+
 
