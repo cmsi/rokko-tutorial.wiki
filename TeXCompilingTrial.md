@@ -13,4 +13,17 @@ bounding boxについて
 * おそらく、bounding boxとは別問題（extractbbを実行して、xbbファイルを用意しても改善しないため。）
 * `pdfcrop`コマンドを使って、余白を取り除く。
 
+### `pdflatex`で、underscoreをhrefすると文字化けする問題
+以下の条件を満たすと、文字化けする。
+* `pdflatex`を使用
+* underscore.styを使って、アンダースコアのエスケープを省略できるようにする
+* \hrefの中でアンダースコアを使う
+
+解決法：
+\hrefに渡す文字列を\urlをかませておけばよい。
+```
+\newcommand{\RokkoFilename}[1]{%
+\href{https://github.com/t-sakashita/rokko/tree/master/#1}{\url{#1}}}
+```
+platexでも、問題なかった。
 
