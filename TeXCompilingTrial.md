@@ -38,6 +38,7 @@ bounding boxについて
 ```
 \documentclass{beamer}
 ```
+二種類のメインtexファイルを作って、Makefileで処理を分けるしかなさそう。
 
 
 
